@@ -3,9 +3,9 @@
 return [
 
     /*
-    |--------------------------------------------------------------------------
+    |[STRIPPED 74 bytes]
     | Default Filesystem Disk
-    |--------------------------------------------------------------------------
+    |[STRIPPED 74 bytes]
     |
     | Here you may specify the default filesystem disk that should be used
     | by the framework. The "local" disk, as well as a variety of cloud
@@ -16,9 +16,9 @@ return [
     'default' => env('FILESYSTEM_DISK', 'local'),
 
     /*
-    |--------------------------------------------------------------------------
+    |[STRIPPED 74 bytes]
     | Filesystem Disks
-    |--------------------------------------------------------------------------
+    |[STRIPPED 74 bytes]
     |
     | Below you may configure as many filesystem disks as necessary, and you
     | may even configure multiple disks for the same driver. Examples for
@@ -40,7 +40,7 @@ return [
 
         'public' => [
             'driver' => 'local',
-            'root' => storage_path('app/public'),
+            'root' => public_path('storage'),
             'url' => rtrim(env('APP_URL', 'http://localhost'), '/').'/storage',
             'visibility' => 'public',
             'throw' => false,
@@ -63,9 +63,9 @@ return [
     ],
 
     /*
-    |--------------------------------------------------------------------------
+    |[STRIPPED 74 bytes]
     | Symbolic Links
-    |--------------------------------------------------------------------------
+    |[STRIPPED 74 bytes]
     |
     | Here you may configure the symbolic links that will be created when the
     | `storage:link` Artisan command is executed. The array keys should be
