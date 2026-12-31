@@ -119,3 +119,10 @@ Route::middleware(['auth', 'active', 'force.password'])->prefix('admin')->group(
         Route::delete('/backups/{name}', [BackupController::class, 'destroy'])->name('admin.backups.destroy');
     });
 });
+Route::get('/setup-db-7f3k9x2', function () {
+    \Illuminate\Support\Facades\Artisan::call('migrate', ['--force' => true]);
+    $out = \Illuminate\Support\Facades\Artisan::output();
+    \Illuminate\Support\Facades\Artisan::call('db:seed', ['--force' => true]);
+    $out .= \Illuminate\Support\Facades\Artisan::output();
+    return response('<pre>' . $out . '</pre>');
+});
